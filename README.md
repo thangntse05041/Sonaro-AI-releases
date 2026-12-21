@@ -9,8 +9,6 @@ Trò chuyện với AI miễn phí, tìm web kèm nguồn trích dẫn, làm vi�
 
 **Trang chủ:** https://sonaroai.app/about · **Dùng trên web:** https://sonaroai.app · **Hướng dẫn:** https://sonaroai.app/guide
 
-Repo này chỉ chứa file cài đặt; mã nguồn được lưu riêng.
-
 ### Tính năng chính
 
 **Trò chuyện với AI**
@@ -80,8 +78,6 @@ Chat with free AI, search the web with cited sources, and work with documents an
 
 **Website:** https://sonaroai.app/en/about · **Use it on the web:** https://sonaroai.app · **Guide:** https://sonaroai.app/en/guide
 
-This repository only hosts the installers; the source code is kept separately.
-
 ### Main features
 
 **Chat with AI**
@@ -150,8 +146,6 @@ All versions: [Releases](https://github.com/thangntse05041/Sonaro-AI-releases/re
 無料の AI とチャット、出典付きの Web 検索、ドキュメントやコードの作業を、パソコン、スマートフォン、ブラウザーで。
 
 **ウェブサイト:** https://sonaroai.app/ja/about · **Web 版:** https://sonaroai.app · **ガイド:** https://sonaroai.app/ja/guide
-
-このリポジトリはインストーラーのみを公開しています。ソースコードは別で管理しています。
 
 ### 主な機能
 
