@@ -66,9 +66,16 @@ env:
   # Creates the release of TAG when no job did yet (two jobs may try at once), then uploads
   # the files given as arguments. Run as: bash -c "$PUBLISH" publish <files…>
   # ${flags[@]+…}: the macOS runner has bash 3.2, where an empty array is "unbound" under set -u.
+  # The hash of each file goes into the log first: the signing (scripts/signRelease.mjs, on the
+  # developer's computer) signs only files with these hashes, since whoever can change a release
+  # cannot change the log of a run.
   PUBLISH: |
     set -euo pipefail
     node "$GITHUB_WORKSPACE/scripts/releaseAudit.mjs" publish "$@"
+    for file in "$@"; do
+      hash=$(openssl dgst -sha512 -binary "$file" | openssl base64 -A)
+      printf 'sonaro-sha512 %s %s\n' "${file##*/}" "$hash"
+    done
     printf '%s\n' "$NOTES" > "$RUNNER_TEMP/notes.md"
     flags=(); [ "$PRERELEASE" = "true" ] && flags+=(--prerelease)
     gh release view "$TAG" >/dev/null 2>&1 ||
